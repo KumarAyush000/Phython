@@ -1,0 +1,17 @@
+DAY 1: Variables, Data Types & Basic I/O
+
+**Concepts to Study:**
+- Variables and naming conventions
+- Data types: int, float, str, bool, list, dict
+- type() function
+- input() and output statements
+- Type casting and conversions
+- Formatted printing (f-strings, format())
+
+**Practice Problems (5 problems):**
+
+1. Print your name, age, and city with formatted output
+2. Take two numbers as input and print their sum
+3. Convert Celsius to Fahrenheit
+4. Take name and age, print: "My name is [name] and I am [age] years old"
+5. Calculate simple interest: SI = (P × R × T) / 100

@@ -1,0 +1,957 @@
+# 50-DAY MEGA PYTHON + DSA MASTERY COURSE
+## Complete Day-by-Day Study Guide & Practice Plan
+
+---
+
+## PHASE 1: PYTHON FUNDAMENTALS (Days 1-10)
+### Build strong Python basics before moving to complex DSA
+
+---
+
+### **DAY 1: Variables, Data Types & Basic I/O**
+**Concepts to Study:**
+- Variables and naming conventions
+- Data types: int, float, str, bool, list, dict
+- type() function
+- input() and output statements
+- Type casting and conversions
+- Formatted printing (f-strings, format())
+
+**Practice Problems (5 problems):**
+1. Print your name, age, and city with formatted output
+2. Take two numbers as input and print their sum
+3. Convert Celsius to Fahrenheit
+4. Take name and age, print: "My name is [name] and I am [age] years old"
+5. Calculate simple interest: SI = (P × R × T) / 100
+
+---
+
+### **DAY 2: Operators & Conditions**
+**Concepts to Study:**
+- Arithmetic operators (+, -, *, /, //, %, **)
+- Comparison operators (==, !=, <, >, <=, >=)
+- Logical operators (and, or, not)
+- if / elif / else statements
+- Ternary operator
+
+**Practice Problems (5 problems):**
+1. Check if a number is even or odd
+2. Find the largest of three numbers
+3. Check if a year is a leap year
+4. Check if a number is divisible by both 5 and 11
+5. Check if a character is a vowel or consonant
+
+---
+
+### **DAY 3: Nested Conditions & Logic Building**
+**Concepts to Study:**
+- Nested if-elif-else statements
+- Complex conditional logic
+- Writing efficient conditions
+- Edge case handling
+
+**Practice Problems (5 problems):**
+1. Grade calculator (90+ = A, 80+ = B, 70+ = C, etc.)
+2. Check voting eligibility (age ≥ 18 and citizenship)
+3. Check if three sides form a valid triangle
+4. Profit or loss calculator with percentage
+5. Electricity bill calculator (different rates for different units)
+
+---
+
+### **DAY 4: For Loops & Iterations**
+**Concepts to Study:**
+- for loop syntax and usage
+- range() function (start, stop, step)
+- Loop control (break, continue)
+- Nested loops
+- Loop optimization
+
+**Practice Problems (5 problems):**
+1. Print numbers from 1 to 100
+2. Print only even numbers between 1-100
+3. Print multiplication table of a given number
+4. Calculate factorial of a number using loop
+5. Find sum of first N natural numbers
+
+---
+
+### **DAY 5: While Loops & Number Manipulation**
+**Concepts to Study:**
+- while loop syntax and conditions
+- Loop termination conditions
+- Infinite loops and how to avoid them
+- Difference between for and while loops
+
+**Practice Problems (5 problems):**
+1. Reverse a number (e.g., 12345 → 54321)
+2. Count number of digits in a number
+3. Find sum of digits in a number
+4. Check if a number is a palindrome
+5. Check if a number is an Armstrong number (e.g., 153 = 1³ + 5³ + 3³)
+
+---
+
+### **DAY 6: String Manipulation Basics**
+**Concepts to Study:**
+- String indexing and slicing
+- String methods (upper(), lower(), strip(), split(), replace())
+- String iteration
+- String immutability
+- String length without using len()
+
+**Practice Problems (5 problems):**
+1. Reverse a string without using slicing
+2. Check if a string is a palindrome
+3. Count vowels in a string
+4. Count consonants in a string
+5. Remove all spaces from a string
+
+---
+
+### **DAY 7: Lists - Basics & Manipulation**
+**Concepts to Study:**
+- List creation and indexing
+- List methods (append, insert, remove, pop, sort, reverse)
+- List slicing
+- List iteration
+- List comprehension (basic)
+
+**Practice Problems (5 problems):**
+1. Find maximum element in a list
+2. Find minimum element in a list
+3. Remove duplicate elements from a list
+4. Find the second largest element in a list
+5. Calculate sum and average of elements in a list
+
+---
+
+### **DAY 8: Dictionaries & Frequency Counting**
+**Concepts to Study:**
+- Dictionary creation and access
+- Dictionary methods (keys(), values(), items(), get())
+- Dictionary iteration
+- Dictionary comprehension (basic)
+- Frequency counting pattern
+
+**Practice Problems (5 problems):**
+1. Count character frequency in a string
+2. Find first non-repeating character in a string
+3. Solve Two Sum problem using dictionary (find two numbers that add up to target)
+4. Group anagrams together from a list of strings
+5. Find majority element in an array (element appearing more than n/2 times)
+
+---
+
+### **DAY 9: Functions & Code Organization**
+**Concepts to Study:**
+- Function definition and parameters
+- Return statements
+- Default parameters
+- *args and **kwargs (basic understanding)
+- Function scope and LEGB rule
+- Documentation strings (docstrings)
+
+**Practice Problems (5 problems):**
+1. Write a function to check if a number is prime
+2. Write a function to generate Fibonacci series up to N terms
+3. Write a function to find GCD of two numbers
+4. Write a function to calculate power of a number
+5. Write a function to check if a string is a palindrome
+
+---
+
+### **DAY 10: Recursion Fundamentals**
+**Concepts to Study:**
+- Recursion concept and base case
+- Recursive vs iterative approach
+- Call stack and recursion depth
+- Time and space complexity of recursion
+- When to use recursion
+
+**Practice Problems (5 problems):**
+1. Calculate factorial using recursion
+2. Generate Fibonacci series using recursion
+3. Reverse a string using recursion
+4. Sum of digits using recursion
+5. Calculate power of a number using recursion
+
+**End of Phase 1 Review:**
+- Write time and space complexity for each problem solved
+- Refactor at least 3 recursive solutions iteratively
+- Create a summary of all topics covered
+
+---
+
+## PHASE 2: ARRAYS, PATTERNS & CORE DSA (Days 11-20)
+### Master essential array techniques and patterns
+
+---
+
+### **DAY 11: Two Pointers Technique**
+**Concepts to Study:**
+- Two pointers pattern overview
+- When to use two pointers
+- Moving pointers simultaneously
+- Convergent and divergent pointers
+- Time complexity optimization
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Move all zeros to the end of array (maintain relative order)
+2. Merge two sorted arrays into one
+3. Remove duplicates from sorted array
+4. Find if two numbers in array sum to target (sorted array)
+5. Reverse an array in-place
+6. **LeetCode:** Valid Palindrome (Easy) - Check if string is palindrome ignoring alphanumeric
+
+---
+
+### **DAY 12: Sliding Window Technique**
+**Concepts to Study:**
+- Sliding window pattern
+- Fixed vs variable window size
+- Window expansion and contraction
+- Common use cases
+- Time complexity optimization from O(n²) to O(n)
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Find longest substring without repeating characters
+2. Find maximum sum of subarray of size K
+3. Find minimum window substring containing all characters
+4. Find all anagrams of pattern in string
+5. Implement sliding window for stock prices
+6. **LeetCode:** Best Time to Buy and Sell Stock (Easy) - Max profit from buying and selling once
+
+---
+
+### **DAY 13: Prefix Sum & Array Manipulation**
+**Concepts to Study:**
+- Prefix sum array concept
+- Building prefix sums efficiently
+- Using prefix sums to answer range queries
+- Space-time trade-offs
+- 2D prefix sums (basic)
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Find subarray with sum equal to K
+2. Calculate range sum queries efficiently
+3. Find equilibrium point in array (sum of left = sum of right)
+4. Find maximum difference between any two elements
+5. Count pairs with given difference
+6. **LeetCode:** Subarray Sum Equals K (Medium) - Count continuous subarrays with sum = k
+
+---
+
+### **DAY 14: Sorting & Sorting Algorithms**
+**Concepts to Study:**
+- Bubble sort (concept and implementation)
+- Selection sort (concept and implementation)
+- Insertion sort (concept and implementation)
+- Time complexity analysis (Best, Average, Worst)
+- Space complexity
+- Stability in sorting
+- When to use which algorithm
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Implement bubble sort from scratch
+2. Implement selection sort from scratch
+3. Implement insertion sort from scratch
+4. Count inversions in array (using merge sort concept)
+5. Sort array by frequency of elements
+6. **LeetCode:** Valid Anagram (Easy) - Check if two strings are anagrams
+
+---
+
+### **DAY 15: Binary Search & Optimization**
+**Concepts to Study:**
+- Binary search algorithm
+- Precondition: sorted array
+- Implementation (recursive and iterative)
+- Finding first/last occurrence
+- Search in rotated sorted array
+- Time complexity: O(log n)
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Implement binary search to find element
+2. Find first occurrence of element in sorted array
+3. Find last occurrence of element in sorted array
+4. Find position to insert element in sorted array
+5. Check if number is power of 2 using binary search
+6. **LeetCode:** Binary Search (Easy) - Find target in sorted array or return -1
+
+---
+
+### **DAY 16: Mixed Array Problems (Advanced Patterns)**
+**Concepts to Study:**
+- Combining multiple techniques
+- Product of array except self
+- Rotation of arrays
+- Matrix traversal basics
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Product of array except self (without division operator)
+2. Rotate array by K positions
+3. Find missing number in array [1...n]
+4. Check if two arrays are equal
+5. Find intersection of two arrays
+6. **LeetCode:** Contains Duplicate (Easy) - Check if array has duplicates
+
+---
+
+### **DAY 17: String Patterns & Advanced String Problems**
+**Concepts to Study:**
+- String matching algorithms basics
+- Anagrams and permutations
+- String compression
+- Pattern matching
+- Group anagrams efficiently
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Group anagrams together
+2. Merge two strings alternately
+3. String compression (e.g., "aaabbb" → "a3b3")
+4. Check if strings are isomorphic
+5. Find second most frequent character in string
+6. **LeetCode:** Group Anagrams (Medium) - Group anagrams from array of strings
+
+---
+
+### **DAY 18: Stack Fundamentals & Applications**
+**Concepts to Study:**
+- Stack data structure (LIFO)
+- Implementation using list
+- Push, pop, peek operations
+- Stack applications: parentheses matching, undo/redo
+- Valid parentheses problem
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Implement stack using list
+2. Check if parentheses/brackets are balanced
+3. Convert infix to postfix expression
+4. Evaluate postfix expression
+5. Remove consecutive duplicates using stack
+6. **LeetCode:** Valid Parentheses (Easy) - Check if parentheses string is valid
+
+---
+
+### **DAY 19: Queue Fundamentals & Deque**
+**Concepts to Study:**
+- Queue data structure (FIFO)
+- Implementation using list (with optimization issues)
+- Deque (double-ended queue)
+- Queue applications
+- BFS preview
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Implement queue using list
+2. Implement queue using deque
+3. Find first non-repeating character using queue
+4. Level order traversal (tree concept)
+5. Sliding window maximum using deque
+6. **LeetCode:** Rotate Array (Medium) - Rotate array to right by k steps
+
+---
+
+### **DAY 20: Phase 2 Review & Mixed Problems**
+**Concepts to Study:**
+- Review all techniques from Phase 2
+- Recognize which technique applies to which problem
+- Optimization strategies
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Move all zeros to end (review Day 11)
+2. Longest substring without repeating (review Day 12)
+3. Subarray sum equals K (review Day 13)
+4. Merge two sorted arrays (review Day 14)
+5. Binary search practice with variation
+6. **LeetCode:** Search in Rotated Sorted Array (Medium) - Find target in rotated sorted array
+
+**End of Phase 2 Review:**
+- Compare different approaches to same problem
+- Analyze time/space complexity tradeoffs
+- Create algorithm cheat sheet
+
+---
+
+## PHASE 3: DATA STRUCTURES DEEP DIVE (Days 21-35)
+### Master key data structures and their applications
+
+---
+
+### **DAY 21: Linked List Basics**
+**Concepts to Study:**
+- Linked list structure (nodes and pointers)
+- Singly linked list
+- Node creation and insertion
+- Traversal
+- Basic operations (insert, delete)
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Insert element at beginning
+2. Insert element at end
+3. Delete element from beginning
+4. Delete element from end
+5. Reverse linked list
+6. **LeetCode:** Top K Frequent Elements (Medium) - Find k most frequent elements
+
+---
+
+### **DAY 22: Linked List Advanced Operations**
+**Concepts to Study:**
+- Fast and slow pointers
+- Middle of linked list
+- Cycle detection
+- Remove cycle
+- Merge sorted linked lists
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Find middle of linked list
+2. Detect cycle in linked list
+3. Find length of cycle
+4. Remove cycle from linked list
+5. Merge two sorted linked lists
+6. **LeetCode:** Product of Array Except Self (Medium) - Array where each element is product of all others
+
+---
+
+### **DAY 23: Trees - DFS & Traversals**
+**Concepts to Study:**
+- Tree structure and terminology
+- Binary tree
+- DFS: Preorder, Inorder, Postorder traversal
+- Recursive and iterative implementations
+- Height and diameter of tree
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Implement preorder traversal (recursive)
+2. Implement inorder traversal (recursive)
+3. Implement postorder traversal (recursive)
+4. Find height of binary tree
+5. Find diameter of binary tree
+6. **LeetCode:** Container With Most Water (Medium) - Find max area between two lines
+
+---
+
+### **DAY 24: Trees - BFS & Level Order**
+**Concepts to Study:**
+- BFS (Breadth First Search)
+- Level order traversal
+- Queue-based approach
+- Applications of BFS
+- Connected components
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Level order traversal (BFS)
+2. Print all nodes at distance K
+3. Zigzag level order traversal
+4. Find max element at each level
+5. Check if tree is balanced
+6. **LeetCode:** Spiral Matrix (Medium) - Return matrix elements in spiral order
+
+---
+
+### **DAY 25: Graphs - Introduction & DFS**
+**Concepts to Study:**
+- Graph representation (adjacency list, adjacency matrix)
+- DFS for graphs
+- Visited tracking
+- Applications: connected components, cycle detection
+- Recursive DFS implementation
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Implement DFS traversal
+2. Count connected components
+3. Detect cycle in undirected graph
+4. Find if path exists between two nodes
+5. Topological sort using DFS
+6. **LeetCode:** Kth Largest Element in Array (Medium) - Find kth largest element
+
+---
+
+### **DAY 26: Graphs - BFS & Advanced Concepts**
+**Concepts to Study:**
+- BFS for graphs
+- Shortest path in unweighted graph
+- All pairs shortest path
+- Graph coloring (bipartite)
+- Dijkstra's algorithm preview
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Implement BFS traversal
+2. Find shortest path between nodes
+3. Check if graph is bipartite
+4. Find all connected components using BFS
+5. Detect cycle in directed graph
+6. **LeetCode:** Validate Stack Sequences (Medium) - Check valid push-pop sequence
+
+---
+
+### **DAY 27: Heap & Priority Queue**
+**Concepts to Study:**
+- Heap data structure (min heap, max heap)
+- Heap operations: insert, delete, heapify
+- Heapq module in Python
+- Priority queue concept
+- Time complexity of heap operations
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Implement min heap from scratch (basic)
+2. Implement max heap using heapq
+3. Find Kth largest element using heap
+4. Find Kth smallest element using heap
+5. Merge K sorted lists using heap
+6. **LeetCode:** Trapping Rain Water (Hard) - Calculate water trapped after rain
+
+---
+
+### **DAY 28: Greedy Algorithm Fundamentals**
+**Concepts to Study:**
+- Greedy algorithm approach
+- Activity selection problem
+- Huffman coding concept
+- Greedy vs Dynamic Programming
+- When greedy works
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Activity/interval scheduling problem
+2. Fractional knapsack problem
+3. Minimum coins for change
+4. Jump game (greedy approach)
+5. Gas station problem
+6. **LeetCode:** Merge k Sorted Lists (Hard) - Merge k sorted linked lists
+
+---
+
+### **DAY 29: Backtracking Fundamentals**
+**Concepts to Study:**
+- Backtracking algorithm
+- Decision tree concept
+- Pruning
+- N-Queens problem
+- Permutations and combinations
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Generate all permutations of a list
+2. Generate all combinations
+3. N-Queens problem (conceptual, 4-Queens code)
+4. Word search in matrix
+5. Rat in maze problem
+6. **LeetCode:** Median of Two Sorted Arrays (Hard) - Find median with O(log(m+n))
+
+---
+
+### **DAY 30: Bit Manipulation**
+**Concepts to Study:**
+- Binary representation
+- Bitwise operators (&, |, ^, ~, <<, >>)
+- Common bit tricks
+- Set bits, unset bits, toggle bits
+- Bit counting
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Check if bit at position is set
+2. Set bit at position
+3. Unset bit at position
+4. Toggle bit at position
+5. Count number of set bits
+6. **LeetCode:** Longest Valid Parentheses (Hard) - Find longest valid parentheses substring
+
+---
+
+### **DAY 31: Dynamic Programming - 1D Problems**
+**Concepts to Study:**
+- What is dynamic programming
+- Memoization vs Tabulation
+- Overlapping subproblems
+- Optimal substructure
+- Bottom-up vs top-down approach
+- Classic 1D DP problems
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Climbing stairs (n stairs, 1 or 2 steps at a time)
+2. House robber (rob non-adjacent houses)
+3. Maximum sum subarray
+4. Coin change (minimum coins)
+5. Longest increasing subsequence
+6. **LeetCode:** Word Ladder (Hard) - Shortest word transformation sequence
+
+---
+
+### **DAY 32: Dynamic Programming - 2D Problems**
+**Concepts to Study:**
+- 2D DP table approach
+- Matrix DP problems
+- Knapsack problem (0/1)
+- LCS (Longest Common Subsequence)
+- Edit distance
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. 0/1 Knapsack problem
+2. Longest common subsequence
+3. Longest common substring
+4. Edit distance (Levenshtein)
+5. Matrix chain multiplication (conceptual)
+6. **LeetCode:** Sliding Window Maximum (Hard) - Max element in each sliding window
+
+---
+
+### **DAY 33: Dynamic Programming - Path & Grid Problems**
+**Concepts to Study:**
+- Minimum/maximum path sum
+- Grid problems
+- Game theory in DP
+- Unique paths problems
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Unique paths in grid (from top-left to bottom-right)
+2. Minimum path sum
+3. Maximum path sum in triangle
+4. Dungeon game
+5. Regular paths with obstacles
+6. **LeetCode:** Edit Distance (Hard) - Minimum operations to convert word1 to word2
+
+---
+
+### **DAY 34: Dynamic Programming - Advanced**
+**Concepts to Study:**
+- Bitmask DP
+- DP with state compression
+- Multiple DP states
+- Combination of DP with other techniques
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Palindrome partitioning (minimum cuts)
+2. Matrix multiplication order
+3. Wildcard matching
+4. Maximum subarray sum with constraint
+5. Buy and sell stock with cooldown
+6. **LeetCode:** Largest Rectangle in Histogram (Hard) - Largest rectangle area in histogram
+
+---
+
+### **DAY 35: Phase 3 Review & Data Structure Consolidation**
+**Concepts to Study:**
+- Review all data structures covered
+- Choose right data structure for problem
+- Hybrid problems combining multiple DS
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. LRU Cache implementation
+2. Design a data structure for autocomplete
+3. Implement Trie (basic)
+4. Implement Union-Find
+5. Implement custom hashmap
+6. **LeetCode:** Longest Increasing Path in Matrix (Hard) - Longest increasing path
+
+**End of Phase 3 Review:**
+- Create decision tree for choosing data structures
+- Compare implementations
+- Practice complex multi-DS problems
+
+---
+
+## PHASE 4: ADVANCED DP & PROBLEM SOLVING (Days 36-45)
+### Master complex DP patterns and advanced problem solving
+
+---
+
+### **DAY 36: DP with State Compression**
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Traveling salesman problem (bitmask DP)
+2. Optimal assignment problem
+3. Maximum weight clique
+4. Sum subset with given difference
+5. Partition equal subset sum
+6. **LeetCode:** Serialize and Deserialize Binary Tree (Hard) - Design serialization algorithm
+
+---
+
+### **DAY 37: DP on Strings (Advanced)**
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Distinct subsequences
+2. Interleaving strings
+3. Palindrome partitioning with minimum cuts
+4. Scramble string
+5. Regular expression matching
+6. **LeetCode:** Sudoku Solver (Hard) - Write algorithm to solve Sudoku puzzle
+
+---
+
+### **DAY 38: DP on Trees & Game Theory**
+**Practice Problems (5 problems + 1 LeetCode):**
+1. House robber on tree
+2. Maximum path sum in binary tree
+3. Nim game solutions
+4. Minimax game theory
+5. Game of stones variants
+6. **LeetCode:** Regular Expression Matching (Hard) - Implement regex with '.' and '*'
+
+---
+
+### **DAY 39: Segment Trees & Fenwick Trees**
+**Concepts to Study:**
+- Segment tree structure
+- Range sum queries
+- Point updates
+- Lazy propagation (basic)
+- Fenwick tree/Binary Indexed Tree
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Implement segment tree
+2. Range sum query using segment tree
+3. Implement Fenwick tree
+4. Count smaller elements to right (using Fenwick)
+5. Range updates and queries
+6. **LeetCode:** Longest Valid Parentheses (Hard) - Revisit with DP approach
+
+---
+
+### **DAY 40: Trie & String Algorithms**
+**Concepts to Study:**
+- Trie (prefix tree) structure
+- Trie implementation
+- Autocomplete using Trie
+- Pattern matching
+- KMP algorithm basics
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Implement Trie
+2. Word search in Trie
+3. Autocomplete implementation
+4. Replace words with Trie
+5. Palindrome pairs (using Trie)
+6. **LeetCode:** Trapping Rain Water (Hard) - Revisit with different approach
+
+---
+
+### **DAY 41: Disjoint Set Union (Union-Find)**
+**Concepts to Study:**
+- Union-Find data structure
+- Path compression
+- Union by rank
+- Connected components
+- Cycle detection in undirected graph
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Implement Union-Find
+2. Find connected components
+3. Detect cycle using Union-Find
+4. Redundant connections problem
+5. Islands problem using Union-Find
+6. **LeetCode:** Median of Two Sorted Arrays (Hard) - Revisit with alternate solution
+
+---
+
+### **DAY 42: Graph Algorithms - Shortest Path**
+**Concepts to Study:**
+- Dijkstra's algorithm
+- Bellman-Ford algorithm
+- Floyd-Warshall algorithm
+- Shortest path in weighted graphs
+- Use cases and comparisons
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Implement Dijkstra's algorithm
+2. Network delay time
+3. Cheapest flights within K stops
+4. Path with maximum probability
+5. All pairs shortest path
+6. **LeetCode:** Merge k Sorted Lists (Hard) - Revisit with heap solution
+
+---
+
+### **DAY 43: Graph Algorithms - Advanced**
+**Concepts to Study:**
+- Topological sort (Kahn's algorithm)
+- Strongly connected components
+- Eulerian path
+- Minimum spanning tree (Kruskal, Prim)
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Course schedule (topological sort)
+2. Alien dictionary
+3. Minimum spanning tree (Kruskal)
+4. Network connectivity with threshold
+5. Accounts merge (Union-Find variation)
+6. **LeetCode:** Word Ladder (Hard) - Revisit with optimized BFS
+
+---
+
+### **DAY 44: Combinatorics & Permutations**
+**Concepts to Study:**
+- Permutations and combinations
+- Catalan numbers
+- Bell numbers
+- Counting problems
+- Generating functions basics
+
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Next permutation
+2. Permutation sequence
+3. Unique paths with different conditions
+4. Valid parentheses combinations
+5. Partition problems
+6. **LeetCode:** Largest Rectangle in Histogram (Hard) - Revisit with stack solution
+
+---
+
+### **DAY 45: Phase 4 Review - Complex Problem Solving**
+**Practice Problems (5 problems + 1 LeetCode):**
+1. Solve 5 hardest problems from previous days
+2. Combine multiple algorithms in one solution
+3. Optimize previous solutions
+4. Analyze time/space complexity deeply
+5. Refactor for readability and efficiency
+6. **LeetCode:** Edit Distance (Hard) - Revisit and optimize
+
+---
+
+## PHASE 5: INTERVIEW SIMULATION & MASTERY (Days 46-50)
+### Full interview preparation with timed practice
+
+---
+
+### **DAY 46: Interview Simulation Round 1**
+**Timed Practice (90 minutes total):**
+- 2 Easy Problems (20-30 min each)
+  - Two Sum
+  - Contains Duplicate
+- 2 Medium Problems (30-40 min each)
+  - Longest Substring Without Repeating Characters
+  - Rotate Array
+- 1 Hard Problem (remaining time)
+  - Search in Rotated Sorted Array
+
+**Submission Format:**
+- Write clean, well-commented code
+- Explain approach and complexity
+- Test with edge cases
+
+---
+
+### **DAY 47: Interview Simulation Round 2**
+**Timed Practice (90 minutes total):**
+- 2 Easy Problems (20-30 min each)
+  - Valid Palindrome
+  - Move Zeroes
+- 2 Medium Problems (30-40 min each)
+  - Group Anagrams
+  - Product of Array Except Self
+- 1 Hard Problem (remaining time)
+  - Trapping Rain Water
+
+**Focus Areas:**
+- Communication of approach
+- Code efficiency
+- Handling edge cases
+
+---
+
+### **DAY 48: Interview Simulation Round 3**
+**Timed Practice (90 minutes total):**
+- 2 Easy Problems (20-30 min each)
+  - Valid Anagram
+  - Binary Search
+- 2 Medium Problems (30-40 min each)
+  - Top K Frequent Elements
+  - Subarray Sum Equals K
+- 1 Hard Problem (remaining time)
+  - Median of Two Sorted Arrays
+
+**Practice Areas:**
+- Optimize solutions after coding
+- Discuss trade-offs
+- Time/space complexity analysis
+
+---
+
+### **DAY 49: Interview Simulation Round 4**
+**Timed Practice (90 minutes total):**
+- 2 Easy Problems (20-30 min each)
+  - Best Time to Buy and Sell Stock
+  - Container With Most Water (reclassified)
+- 2 Medium Problems (30-40 min each)
+  - Spiral Matrix
+  - Kth Largest Element
+- 1 Hard Problem (remaining time)
+  - Word Ladder
+
+**Final Refinements:**
+- Practice explaining under pressure
+- Mock interview format
+- Record yourself solving problems
+
+---
+
+### **DAY 50: Final Mastery Review & Reflection**
+**Comprehensive Review:**
+- Solve all 5 hardest problems from the course again
+- Create solution patterns cheat sheet
+- Identify weak areas and practice them
+- Review all DP solutions
+- Test on mixed difficulty problem set
+
+**Final Assessment:**
+- Time yourself on 10 random problems
+- Analyze patterns in mistakes
+- Create personal interview playbook
+- Document key insights and lessons learned
+
+---
+
+## SUPPLEMENTARY RESOURCES
+
+### **Common Patterns to Master:**
+1. Two Pointers
+2. Sliding Window
+3. Prefix Sum
+4. Binary Search
+5. DFS & BFS
+6. Backtracking
+7. Dynamic Programming
+8. Greedy Algorithms
+9. Union-Find
+10. Heap/Priority Queue
+
+### **Complexity Cheat Sheet:**
+- Constant: O(1)
+- Logarithmic: O(log n)
+- Linear: O(n)
+- Linearithmic: O(n log n)
+- Quadratic: O(n²)
+- Cubic: O(n³)
+- Exponential: O(2ⁿ)
+- Factorial: O(n!)
+
+### **Study Tips:**
+- Understand BEFORE coding
+- Practice similar problems together
+- Review mistakes daily
+- Explain solutions out loud
+- Optimize after getting correct answer
+- Track your progress
+- Test edge cases thoroughly
+- Review solutions from others
+
+### **Success Metrics:**
+- Can solve problem independently
+- Explain approach clearly
+- Write bug-free code
+- Analyze time/space complexity
+- Suggest optimizations
+- Handle all edge cases
+
+---
+
+## NOTES:
+- Adjust pace based on your learning speed
+- Spend more time on difficult concepts
+- Implement each data structure from scratch at least once
+- Practice explaining while coding (mock interviews)
+- Build a personal solutions repository
+- Review previously solved problems weekly
+- Focus on understanding, not just memorizing
+- Time yourself during practice
+- Analyze your solutions thoroughly
+
+**GOOD LUCK! Follow this 50-day plan consistently and you'll be interview-ready!**
